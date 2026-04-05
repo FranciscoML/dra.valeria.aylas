@@ -293,14 +293,14 @@
   <section class="about" id="sobre-mi">
     <div class="about-text reveal">
       <span class="section-tag">Sobre mí</span>
-      <h2>Formada para <em>sanar,</em><br>comprometida con tu recuperación</h2>
+      <h2><em>Comprometida</em> con tu recuperación</h2>
 
       <!-- Tagline con líneas decorativas laterales -->
       <p class="about-tagline">Movimiento con propósito · Tratamiento con evidencia</p>
 
-      <p>Soy médica cirujana egresada de la Universidad Nacional Federico Villarreal, especializada en Medicina Física y Rehabilitación. Acompaño a mis pacientes en su proceso de recuperación para que vuelvan a moverse, aliviar el dolor y recuperar su bienestar, desde un enfoque integral, cercano y humanizado.</p>
-      <p>Mi práctica está enfocada en el diagnóstico y tratamiento del dolor musculoesquelético, lesiones deportivas y rehabilitación postquirúrgica, integrando terapias de medicina regenerativa cuando el caso lo requiere, con planes personalizados según cada etapa de recuperación.</p>
-      <p>Cuento con formación especializada complementada con experiencia clínica en instituciones de referencia nacional e internacional: Hospital 12 de Octubre (Madrid), Institut Guttmann (Barcelona), Instituto Nacional de Rehabilitación "Dra. Adriana Rebaza Flores", Hospital Nacional Edgardo Rebagliati Martins y Clínica San Gabriel.</p>
+      <p>Soy médica cirujana egresada de la Universidad Nacional Federico Villarreal y especialista en Medicina Física y Rehabilitación. Acompaño a mis pacientes en su proceso de recuperación para que vuelvan a moverse con mayor libertad, alivien el dolor y mejoren su calidad de vida, desde un enfoque integral, cercano y basado en evidencia.</p>
+      <p>Mi práctica está enfocada en el diagnóstico y tratamiento del dolor musculoesquelético, lesiones deportivas y rehabilitación postquirúrgica, integrando terapias de medicina regenerativa dentro de planes personalizados según cada etapa del proceso.</p>
+      <p>Cuento con formación especializada en el Instituto Nacional de Rehabilitación “Dra. Adriana Rebaza Flores”, complementada con experiencia clínica en instituciones de referencia nacional como el Hospital Nacional Edgardo Rebagliati Martins y la Clínica San Gabriel; así como experiencia internacional en el Hospital 12 de Octubre (Madrid) y el Institut Guttmann (Barcelona).</p>
 
       <div class="credentials">
         <div class="credential-item">
@@ -403,7 +403,7 @@
       <div class="info-items">
         <div class="info-item">
           <div class="info-item-icon">🕐</div>
-          <div><strong>Horario de atención</strong><span>Lunes a Viernes · 8:30 AM – 8:00 PM</span></div>
+          <div><strong>Horario de atención</strong><span>Lunes a Viernes · 9:00 AM – 8:00 PM</span></div>
         </div>
         <div class="info-item">
           <div class="info-item-icon">📍</div>
@@ -436,7 +436,6 @@
             <label>Hora preferida *</label>
             <select name="time" required>
               <option value="">Seleccionar hora</option>
-              <option value="08:00">08:00 AM</option>
               <option value="09:00">09:00 AM</option>
               <option value="10:00">10:00 AM</option>
               <option value="11:00">11:00 AM</option>
@@ -552,7 +551,7 @@
     var today = new Date();
     if (dateInput) dateInput.setAttribute('min', today.getFullYear() + '-' + String(today.getMonth()+1).padStart(2,'0') + '-' + String(today.getDate()).padStart(2,'0'));
 
-    var ALL_TIMES = ['08:00','09:00','10:00','11:00','12:00','14:00','15:00','16:00','17:00','18:00','19:00','20:00'];
+    var ALL_TIMES = ['09:00','10:00','11:00','12:00','14:00','15:00','16:00','17:00','18:00','19:00','20:00'];
     function resetTimeOptions(ocupados) {
       ocupados = ocupados || [];
       timeSelect.innerHTML = '<option value="">Seleccionar hora</option>';
